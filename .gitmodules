@@ -1,0 +1,3 @@
+[submodule "nvim/.config/nvim/neovim"]
+	path = nvim/.config/nvim/neovim
+	url = git@github.com:dejazzhands/neovim.git
